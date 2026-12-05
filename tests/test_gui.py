@@ -3,6 +3,11 @@ Tests for the reusable parts of the graphical interface (form validation,
 tables, drop-downs). They need a display but no database, and skip
 themselves where no display is available (for example on a CI server).
 """
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 import tkinter as tk
 import unittest
