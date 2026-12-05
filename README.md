@@ -77,7 +77,14 @@ The main objectives are to:
 │   ├── gui_operations.py
 │   ├── gui_theme.py
 │   ├── gui_widgets.py
-│   └── other application modules
+│   ├── products.py
+│   ├── stores.py
+│   ├── inventory.py
+│   ├── customers.py
+│   ├── sales.py
+│   ├── orders.py
+│   ├── vendors.py
+│   └── reports.py
 └── tests/
     ├── test_database.py
     ├── test_inventory.py
